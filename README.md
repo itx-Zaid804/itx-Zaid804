@@ -98,9 +98,7 @@ I'm interested in developing powerful web applications, designing beautiful inte
 ## 📈 Contribution Activity Graph
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=itx-Zaid804&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=itx-Zaid804&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 </div>
 
 ---
