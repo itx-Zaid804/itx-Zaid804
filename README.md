@@ -99,7 +99,7 @@ I'm interested in developing powerful web applications, designing beautiful inte
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=itx-Zaid804&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
 
@@ -109,7 +109,7 @@ I'm interested in developing powerful web applications, designing beautiful inte
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" width="100%" />
+<img src="https://github-profile-trophy.vercel.app/?username=itx-Zaid804&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" width="100%" />
 
 </div>
 
@@ -117,11 +117,10 @@ I'm interested in developing powerful web applications, designing beautiful inte
 
 ## 🐍 Watch My Contributions Get Eaten!
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/snake.svg" alt="Snake animation" />
-
-</div>
+<img
+  src="https://raw.githubusercontent.com/itx-Zaid804/itx-Zaid804/output/snake.svg"
+  width="100%"
+/>
 
 ---
 
