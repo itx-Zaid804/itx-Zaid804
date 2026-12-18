@@ -115,8 +115,13 @@ I'm interested in developing powerful web applications, designing beautiful inte
 
 ## 🐍 Watch My Contributions Get Eaten!
 
-<img src="https://raw.githubusercontent.com/itx-Zaid804/itx-Zaid804/output/snake.svg" width="100%" />
-
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/itx-Zaid804/itx-Zaid804/refs/heads/output/snake.svg"
+    alt="GitHub Contribution Snake Animation"
+    width="100%"
+  />
+</div>
 ---
 
 ## 🚀 Featured Projects
