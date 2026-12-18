@@ -117,7 +117,7 @@ I'm interested in developing powerful web applications, designing beautiful inte
 
 <div align="center">
   <img
-    src="https://raw.githubusercontent.com/itx-Zaid804/itx-Zaid804/refs/heads/output/snake.svg"
+    src="https://raw.githubusercontent.com/itx-Zaid804/N4si/output/snake.svg"
     alt="GitHub Contribution Snake Animation"
     width="100%"
   />
