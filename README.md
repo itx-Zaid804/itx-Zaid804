@@ -107,7 +107,7 @@ I'm interested in developing powerful web applications, designing beautiful inte
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=itx-Zaid804&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" width="100%" />
+<img src="https://gitshine.com/trophy?username=itx-Zaid804&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" width="100%" />
 
 </div>
 
